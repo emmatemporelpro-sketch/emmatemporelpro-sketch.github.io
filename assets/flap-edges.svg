@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <!-- Paper thickness along the two cut edges of the triangular flap (not the box diagonals). -->
+  <polyline points="4,1 500,996 996,1" fill="none" stroke="rgb(40,18,8)" stroke-opacity="0.28" stroke-width="3.2" stroke-linejoin="round"/>
+  <polyline points="10,3 500,984 990,3" fill="none" stroke="rgb(255,246,230)" stroke-opacity="0.30" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

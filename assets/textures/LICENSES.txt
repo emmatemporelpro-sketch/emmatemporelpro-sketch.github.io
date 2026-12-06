@@ -1,0 +1,41 @@
+Photographic textures used on the intro envelope.
+Composites were color-graded and, where noted, overlaid with a second
+CC0 paper scan and a baked lighting pass from a CC0 normal map.
+
+--------------------------------------------------------------------------------
+paper-envelope.jpg, paper-letter.jpg
+  Primary photograph:
+    File:   Parchment.00.jpg
+    Author: Caleb Kimbrough (Flickr: Waynestock)
+    Source: https://commons.wikimedia.org/wiki/File:Parchment.00.jpg
+    License: Creative Commons Attribution 2.0 Generic (CC BY 2.0)
+             https://creativecommons.org/licenses/by/2.0/
+    Notes: Cropped, color-graded toward cream cotton paper, and used as albedo.
+
+  Fiber / tooth overlay and baked relief lighting:
+    Paper001 and Paper006 (2K JPG color + OpenGL normal maps)
+    Author: ambientCG (Lennart Demes)
+    Source: https://ambientcg.com/view?id=Paper001
+            https://ambientcg.com/view?id=Paper006
+    License: Creative Commons 0 (CC0 1.0)
+             https://docs.ambientcg.com/license/
+    Notes: Color maps used as a soft-light fiber overlay. Normal maps used
+           only to bake a gentle Lambert shading pass into the JPEG (the
+           normal maps themselves are not shipped).
+
+fold-ao.webp
+  Original baked crease / ambient-occlusion overlay (not a third-party photo).
+  Shipped under the same terms as the site.
+
+envelope-deckle-mask.png (site assets/)
+  Original raster mask with an irregular deckled edge. Not a third-party photo.
+
+--------------------------------------------------------------------------------
+wax-seal.webp, wax-seal-left.webp, wax-seal-right.webp
+  File:   1778 wax seal of merchant guild in Sombor.jpg
+  Author: Scanned by Ravnoplov
+  Source: https://commons.wikimedia.org/wiki/File:1778_wax_seal_of_merchant_guild_in_Sombor.jpg
+  License: Public domain
+  Notes: Cut out from the white background, resized, and split along a jagged
+         path into two halves for the opening animation. No monogram was added
+         so the photograph stays unaltered in its relief.

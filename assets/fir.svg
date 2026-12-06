@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 140">
+  <path d="M34 8 C 36 40, 36 80, 34 132" fill="none" stroke="#3A2A18" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="none" stroke="#1F5A36" stroke-width="1.35" stroke-linecap="round">
+    <path d="M34 18 L16 30"/>
+    <path d="M34 22 L52 34"/>
+    <path d="M34 30 L12 44"/>
+    <path d="M34 34 L56 48"/>
+    <path d="M34 42 L10 58"/>
+    <path d="M34 46 L58 62"/>
+    <path d="M34 54 L14 70"/>
+    <path d="M34 58 L54 74"/>
+    <path d="M34 66 L12 82"/>
+    <path d="M34 70 L56 86"/>
+    <path d="M34 78 L16 94"/>
+    <path d="M34 82 L52 98"/>
+    <path d="M34 90 L18 106"/>
+    <path d="M34 94 L50 110"/>
+    <path d="M34 102 L22 116"/>
+    <path d="M34 106 L46 120"/>
+  </g>
+  <g fill="none" stroke="#3A7A48" stroke-width="1.05" stroke-linecap="round" opacity="0.9">
+    <path d="M34 20 L20 28"/>
+    <path d="M34 26 L48 36"/>
+    <path d="M34 38 L18 50"/>
+    <path d="M34 50 L50 64"/>
+    <path d="M34 62 L20 76"/>
+    <path d="M34 74 L48 88"/>
+    <path d="M34 86 L22 100"/>
+    <path d="M34 98 L46 112"/>
+  </g>
+</svg>

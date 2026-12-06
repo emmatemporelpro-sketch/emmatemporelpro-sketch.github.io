@@ -1,0 +1,36 @@
+Sounds bundled with the Christmas CV site (Emma Temporel).
+All audio is self-hosted. Original works are Creative Commons 0 (CC0 / public domain).
+Source files were Freesound HQ previews of those CC0 works, then trimmed, faded
+and loudness-normalized with ffmpeg for short web playback (MP3 + Ogg Vorbis).
+
+--------------------------------------------------------------------------------
+seal-crack.{mp3,ogg}
+  Title:  Bone Crack!
+  Author: Robo9418
+  Source: https://freesound.org/people/Robo9418/sounds/869107/
+  License: Creative Commons 0 (CC0 1.0)
+  Notes: Unmodified in character; short fade-out and loudness normalization.
+         Used as the wax-seal snap.
+
+flap-open.{mp3,ogg}
+  Title:  Opening Envelope Letter Mail
+  Author: Filmscore
+  Source: https://freesound.org/people/Filmscore/sounds/830195/
+  License: Creative Commons 0 (CC0 1.0)
+  Notes: Excerpt ~0.45–2.65 s of the original (opening rustle). Later crumple
+         material from the same recording was not used. Fade in/out + loudnorm.
+
+letter-slide.{mp3,ogg}
+  Title:  Sliding Envelope.wav
+  Author: MTJohnson
+  Source: https://freesound.org/people/MTJohnson/sounds/444431/
+  License: Creative Commons 0 (CC0 1.0)
+  Notes: Short fades and loudness normalization only.
+
+sparkle.{mp3,ogg}
+  Title:  Sleigh Bell Short 01.wav
+  Author: JoshuaPomeroy
+  Source: https://freesound.org/people/JoshuaPomeroy/sounds/541360/
+  License: Creative Commons 0 (CC0 1.0)
+  Notes: Volume lowered, short fade-out, loudness normalization. Optional
+         sparkle when the CV page appears.
